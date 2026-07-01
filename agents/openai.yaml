@@ -1,0 +1,4 @@
+interface:
+  display_name: "我的流程图大手子"
+  short_description: "把业务流程文档转成专业、整齐、可编辑的 draw.io 流程图"
+  default_prompt: "使用 $my-flowchart-master 将这份业务流程文档整理成可编辑的 draw.io 流程图并完成视觉校验。"
